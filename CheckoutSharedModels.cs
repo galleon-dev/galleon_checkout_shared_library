@@ -50,7 +50,7 @@ namespace Galleon.Checkout.Shared
     
     /// /authenticate Response example :
     /// {
-    ///     "accessToken" : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.........xdg3d7xMIVAhDm_9JpSl5MENnmWAaZDHRjApWUMj-t8",
+    ///     "accessToken" : "<redacted>",
     ///     "appId"       : "test.app",
     ///     "id"          : 1,
     ///     "externalId"  : "user id 1"
@@ -214,7 +214,7 @@ namespace Galleon.Checkout.Shared
     ///                   "Headers"       :
     ///                                   {
     ///                                       "Content-Type" : "application/json",
-    ///                                       "BT-API-KEY"   : "key_test_us_pvt_Vii1FVRcm9BVtiUjZQBsX.2cb2d1e874906289f09adb4640bdf3d9"
+    ///                                       "BT-API-KEY"   : "<redacted>"
     ///                                   }
     ///               }
     /// }
